@@ -4,11 +4,14 @@
 
 ### Durable correction of memorized errors in frozen language models
 
-**Serghei Brinza** · Independent Researcher · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)
+**Serghei Brinza** · Independent Researcher, Vienna, Austria · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21845022-1b3a6b)](https://doi.org/10.5281/zenodo.21845022)
 ![parts](https://img.shields.io/badge/parts-3-c9922e)
 ![experiments](https://img.shields.io/badge/experiments-6-1b3a6b)
+
+**[Paper (PDF)](paper/Brinza-2026-The-Second-Loop.pdf)** · the same file as the [Zenodo record](https://doi.org/10.5281/zenodo.21845022)<br>
+Series: *AI and Humans: A Comparison of Development and Evolution*
 
 </div>
 
