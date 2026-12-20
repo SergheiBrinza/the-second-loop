@@ -6,11 +6,11 @@
 
 **Serghei Brinza** · Independent Researcher, Vienna, Austria · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21845022-1b3a6b)](https://doi.org/10.5281/zenodo.21845022)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21845021-1b3a6b)](https://doi.org/10.5281/zenodo.21845021)
 ![parts](https://img.shields.io/badge/parts-3-c9922e)
 ![experiments](https://img.shields.io/badge/experiments-6-1b3a6b)
 
-**[Paper (PDF)](paper/Brinza-2026-The-Second-Loop.pdf)** · the same file as the [Zenodo record](https://doi.org/10.5281/zenodo.21845022)<br>
+**[Paper (PDF)](paper/Brinza-2026-The-Second-Loop.pdf)** · the same file as the [Zenodo record](https://doi.org/10.5281/zenodo.21845021)<br>
 Series: *AI and Humans: A Comparison of Development and Evolution*
 
 </div>
@@ -61,7 +61,7 @@ Several headline figures are 100%. Under frozen weights, a static notebook and g
                in Frozen Language Models},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.21845022}
+  doi       = {10.5281/zenodo.21845021}
 }
 ```
 
